@@ -1,4 +1,3 @@
-
 import { Link } from "react-router-dom";
 import { useLanguage } from "../context/LanguageContext";
 import SiteLayout from "../components/SiteLayout";
@@ -7,11 +6,36 @@ function HowItWorks() {
   const { t } = useLanguage();
 
   const steps = [
-    { number: "01", icon: "◉", title: t.how.step1, description: t.how.step1Desc },
-    { number: "02", icon: "▦", title: t.how.step2, description: t.how.step2Desc },
-    { number: "03", icon: "▤", title: t.how.step3, description: t.how.step3Desc },
-    { number: "04", icon: "▥", title: t.how.step4, description: t.how.step4Desc },
-    { number: "05", icon: "✦", title: t.how.step5, description: t.how.step5Desc }
+    {
+      number: "01",
+      icon: "◉",
+      title: t.how.step1,
+      description: t.how.step1Desc,
+    },
+    {
+      number: "02",
+      icon: "▦",
+      title: t.how.step2,
+      description: t.how.step2Desc,
+    },
+    {
+      number: "03",
+      icon: "▤",
+      title: t.how.step3,
+      description: t.how.step3Desc,
+    },
+    {
+      number: "04",
+      icon: "▥",
+      title: t.how.step4,
+      description: t.how.step4Desc,
+    },
+    {
+      number: "05",
+      icon: "✦",
+      title: t.how.step5,
+      description: t.how.step5Desc,
+    },
   ];
 
   return (
@@ -19,7 +43,9 @@ function HowItWorks() {
       <section className="page-hero">
         <div className="container">
           <span className="section-label">{t.how.eyebrow}</span>
-          <h1 className="section-title">{t.how.title} <span>{t.how.highlight}</span></h1>
+          <h1 className="section-title">
+            {t.how.title} <span>{t.how.highlight}</span>
+          </h1>
           <p className="section-description">{t.how.description}</p>
         </div>
       </section>
@@ -28,9 +54,13 @@ function HowItWorks() {
         <div className="container">
           <div className="steps-layout">
             <div className="steps-intro">
-              <span className="section-label">YOUR BUSINESS JOURNEY</span>
-              <h2 className="section-title">From setup to <span>smarter decisions.</span></h2>
-              <p className="section-description">Follow a connected process to manage your shop activities, understand your business and plan ahead.</p>
+              <span className="section-label">{t.how.journey}</span>
+
+              <h2 className="section-title">
+                {t.how.journeyTitle} <span>{t.how.journeyHighlight}</span>
+              </h2>
+
+              <p className="section-description">{t.how.journeyDescription}</p>
             </div>
 
             <div className="steps-list">
@@ -53,20 +83,38 @@ function HowItWorks() {
       <section className="section workflow-summary">
         <div className="container">
           <div className="section-center">
-            <span className="section-label">THE COMPLETE FLOW</span>
-            <h2 className="section-title">One shop. <span>One connected system.</span></h2>
+            <span className="section-label">{t.how.flowLabel}</span>
+
+            <h2 className="section-title">
+              {t.how.flowTitle} <span>{t.how.flowHighlight}</span>
+            </h2>
           </div>
 
           <div className="flow-line">
-            <div><span>01</span><strong>Setup</strong></div>
+            <div>
+              <span>01</span>
+              <strong>{t.how.flow1}</strong>
+            </div>
             <i>→</i>
-            <div><span>02</span><strong>Products</strong></div>
+            <div>
+              <span>02</span>
+              <strong>{t.how.flow2}</strong>
+            </div>
             <i>→</i>
-            <div><span>03</span><strong>Billing</strong></div>
+            <div>
+              <span>03</span>
+              <strong>{t.how.flow3}</strong>
+            </div>
             <i>→</i>
-            <div><span>04</span><strong>Insights</strong></div>
+            <div>
+              <span>04</span>
+              <strong>{t.how.flow4}</strong>
+            </div>
             <i>→</i>
-            <div><span>05</span><strong>Planning</strong></div>
+            <div>
+              <span>05</span>
+              <strong>{t.how.flow5}</strong>
+            </div>
           </div>
         </div>
       </section>
@@ -74,11 +122,16 @@ function HowItWorks() {
       <section className="home-cta">
         <div className="container cta-inner">
           <div>
-            <span className="section-label">EXPLORE THE PLATFORM</span>
-            <h2>Discover the tools built for your shop.</h2>
-            <p>Explore the features of Smart Shop Manager.</p>
+            <span className="section-label">{t.how.exploreLabel}</span>
+
+            <h2>{t.how.exploreTitle}</h2>
+
+            <p>{t.how.exploreDescription}</p>
           </div>
-          <Link to="/features" className="btn btn-primary">{t.common.explore} ↗</Link>
+
+          <Link to="/features" className="btn btn-primary">
+            {t.common.explore} ↗
+          </Link>
         </div>
       </section>
     </SiteLayout>

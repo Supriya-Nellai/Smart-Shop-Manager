@@ -40,13 +40,13 @@ const en = {
     workflow: "HOW IT WORKS",
     workflowTitle: "A simpler way to run your business.",
     workflowDescription: "From adding products to understanding your sales, manage your shop through one connected workflow.",
-    ai:"INTELLIGENT SUPPORT",
+    ai: "INTELLIGENT SUPPORT",
     aiTitle: "Ask your business anything.",
     aiDescription: "Get useful answers about products, stock and sales through a multilingual AI assistant.",
-    forecast:"MACHINE LEARNING",
+    forecast: "MACHINE LEARNING",
     forecastTitle: "Plan ahead with intelligent forecasting.",
     forecastDescription: "Understand possible future demand and make better stock planning decisions.",
-    cta:"SMARTER RETAIL STARTS HERE",
+    cta: "SMARTER RETAIL STARTS HERE",
     ctaTitle: "Ready to manage your shop smarter?",
     ctaDescription: "Bring your shop operations together with Smart Shop Manager."
   },
@@ -86,7 +86,26 @@ const en = {
     step4: "Track Your Business",
     step4Desc: "Review sales, inventory and business insights.",
     step5: "Plan Ahead",
-    step5Desc: "Use AI assistance and demand forecasts to support decisions."
+    step5Desc: "Use AI assistance and demand forecasts to support decisions.",
+
+    journey: "YOUR BUSINESS JOURNEY",
+    journeyTitle: "From setup to",
+    journeyHighlight: "smarter decisions.",
+    journeyDescription: "Follow a connected process to manage your shop activities, understand your business and plan ahead.",
+
+    flowLabel: "THE COMPLETE FLOW",
+    flowTitle: "One shop.",
+    flowHighlight: "One connected system.",
+
+    flow1: "Setup",
+    flow2: "Products",
+    flow3: "Billing",
+    flow4: "Insights",
+    flow5: "Planning",
+
+    exploreLabel: "EXPLORE THE PLATFORM",
+    exploreTitle: "Discover the tools built for your shop.",
+    exploreDescription: "Explore the features of Smart Shop Manager."
   },
   ai: {
     eyebrow: "INTELLIGENT BUSINESS SUPPORT",
@@ -98,7 +117,41 @@ const en = {
     example2: "What are my top-selling products?",
     example3: "How much was my monthly revenue?",
     example4: "இன்று அதிகம் விற்பனையான பொருள் எது?",
-    note: "The assistant is designed to answer supported business questions using actual shop data."
+    note: "The assistant is designed to answer supported business questions using actual shop data.",
+    example4: "Which product sold the most today?",
+
+    companion: "YOUR DIGITAL BUSINESS COMPANION",
+    contentTitle: "Business information,",
+    contentHighlight: "made easier to understand.",
+    contentDescription: "The AI assistant is designed to understand supported business questions and use relevant shop information to provide useful answers.",
+
+    benefit1: "English and Tamil questions",
+    benefit2: "Natural language interaction",
+    benefit3: "Product and inventory information",
+    benefit4: "Sales-related business questions",
+
+    assistantName: "Smart Assistant",
+    assistantSubtitle: "Business information assistant",
+    welcome: "Hello! You can ask questions about your shop's products, stock and sales.",
+    inputPlaceholder: "Ask a business question...",
+
+    helpLabel: "HOW IT HELPS",
+    helpTitle: "From questions to",
+    helpHighlight: "useful insights.",
+
+    card1Title: "Ask naturally",
+    card1Description: "Enter a supported question in English or Tamil instead of navigating through multiple records.",
+
+    card2Title: "Use shop information",
+    card2Description: "The system is designed to retrieve relevant information from the authorised shop database.",
+
+    card3Title: "Understand the answer",
+    card3Description: "Receive a clear response that helps you understand your business information.",
+
+    ctaLabel: "SMARTER BUSINESS SUPPORT",
+    ctaTitle: "Explore all Smart Shop Manager features.",
+    ctaDescription: "Discover the tools that support everyday shop operations."
+
   },
   forecasting: {
     eyebrow: "MACHINE LEARNING",
@@ -111,19 +164,43 @@ const en = {
     point2: "Identify demand patterns over time.",
     point3: "Estimate future product demand.",
     point4: "Support restocking decisions.",
-    note: "Forecasts are estimates and should be considered alongside actual shop conditions."
+    note: "Forecasts are estimates and should be considered alongside actual shop conditions.",
+
   },
   about: {
     eyebrow: "ABOUT THE PROJECT",
-    title: "Built around",
-    highlight: "real retail needs.",
-    description: "Smart Shop Manager is designed to bring essential retail operations, AI assistance and demand forecasting into one web application.",
+    title: "Built for real retail business needs",
+    highlight: "and everyday operations.",
+    description: "Smart Shop Manager brings essential retail operations, AI assistance and demand forecasting together in one web application.",
+
     missionTitle: "Our Mission",
-    missionDescription: "Make everyday retail management simpler and more accessible for small shop owners.",
+    missionDescription: "To make everyday business management easier and more accessible for small shop owners.",
+
     visionTitle: "Our Vision",
-    visionDescription: "Support smarter retail decisions through connected digital tools and useful business insights.",
-    audienceTitle: "Designed For",
-    audienceDescription: "Small grocery stores, provision shops, vegetable shops and local retail businesses."
+    visionDescription: "To support better business decisions through connected digital tools and useful business insights.",
+
+    audienceTitle: "Who It Is For",
+    audienceDescription: "Small grocery stores, provision shops, vegetable shops and local retail businesses.",
+
+    projectLabel: "OUR PROJECT",
+    projectTitle: "Making retail management",
+    projectHighlight: "more connected.",
+    projectDescription1: "Small retail businesses handle many everyday activities, including maintaining products, tracking stock, preparing bills and understanding sales. Smart Shop Manager brings these essential activities together through a single web application.",
+    projectDescription2: "The project combines retail management features with multilingual AI assistance and machine learning-based demand forecasting.",
+
+    purposeLabel: "01 / OUR PURPOSE",
+    directionLabel: "02 / OUR DIRECTION",
+
+    audienceLabel: "WHO IT IS FOR",
+
+    audience1: "Grocery Stores",
+    audience2: "Provision Shops",
+    audience3: "Vegetable Shops",
+    audience4: "Local Retail Businesses",
+
+    ctaLabel: "SMART RETAIL MANAGEMENT",
+    ctaTitle: "Discover what Smart Shop Manager can do.",
+    ctaDescription: "Explore our platform features and workflow."
   },
   contact: {
     eyebrow: "GET IN TOUCH",
@@ -137,7 +214,22 @@ const en = {
     placeholderName: "Enter your name",
     placeholderEmail: "Enter your email",
     placeholderSubject: "Enter a subject",
-    placeholderMessage: "Write your message"
+    placeholderMessage: "Write your message",
+    infoLabel: "CONTACT INFORMATION",
+    infoTitle: "We would love to",
+    infoHighlight: "hear from you.",
+    infoDescription: "Send us your questions or feedback about Smart Shop Manager.",
+
+    emailTitle: "Email",
+    emailDetails: "Contact details will be added soon.",
+
+    projectTitle: "Project",
+    projectName: "Smart Shop Manager",
+
+    successTitle: "Thank you!",
+    successMessage: "Your message has been submitted in this demo. It has not been sent to a server.",
+
+    sendAnother: "Send Another Message"
   },
   footer: {
     description: "A smarter way to manage everyday retail operations.",
